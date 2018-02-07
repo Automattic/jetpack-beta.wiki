@@ -8,7 +8,7 @@ Do sign up for the [beta program](https://jetpack.com/beta/).
 Do report issue about [Jetpack here](https://github.com/Automattic/jetpack/issues/new)
 
 ## Releasing a new version of Jetpack Beta 
-- Create a release tag from the master branch. 
+- [Create a release tag](https://github.com/Automattic/jetpack-beta/releases/new) from the `master` branch. 
 - Make sure the the Jetpack Beta version is unique. See https://github.com/Automattic/jetpack-beta/blob/master/jetpack-beta.php#L6
 - This will trigger an autoupdate for all the Sites that have autoupdates enabled. 
 
