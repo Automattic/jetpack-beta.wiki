@@ -11,7 +11,7 @@ Do report issue about [Jetpack!](https://github.com/Automattic/jetpack/issues/ne
 - Release a new version of Jetpack Beta via the Monorepo's usual process.
 - Tag a new version in this repo in the `x.y.z` format. (The older `v1.0.0` format is legacy for pre-3.0 versions. No longer needed, though super old sites running 2.x versions need to manually update).
 - Download the source ZIP for the tag. (On OS X, it'll unzip into a folder of `jetpack-beta-3.0.3`)
-- Rename that directory to `jetpack-beta` and ZIP *that folder*. Ensure the file name is `jetpack-beta.zip`.
+- Rename that directory to `jetpack-beta` and then run `zip -r jetpack-beta.php jetpack-beta/` via Terminal sitting on the directory that has `jetpack-beta` within it.
 - Create a GitHub release of that tag and upload it as an asset to the GitHub Release.
 - This will trigger an autoupdate for all the Sites that have autoupdates enabled. 
 
